@@ -3,6 +3,7 @@ Existing concepts in other AGV systems.
 References
   - https://ardupilot.org/ardupilot/index.html
   - https://github.com/boston-dynamics/spot-sdk (TODO)
+  - https://dev.px4.io/master/en/ (TODO)
 
 Vehicle
   - RC receiver (unidirectional) + Telemetry radio (bidirectional) + GPS + sensors
