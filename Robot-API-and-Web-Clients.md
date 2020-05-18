@@ -64,9 +64,9 @@ schema/
 
 ```
 
-proto/**/*.proto -> protoc -> tractor/genproto/*.py
-proto/**/*.proto -> protoc-gen-validate -> tractor/genproto/validators/*.py
-proto/**/*.proto -> pbjs / pbts -> frontend/genproto/*.{js, d.ts}
+schema/**/*.proto -> protoc -> tractor/genproto/*.py
+schema/**/*.proto -> protoc-gen-validate -> tractor/genproto/validators/*.py
+schema/**/*.proto -> pbjs / pbts -> frontend/genproto/*.{js, d.ts}
 
 // At compile-time
 1. TS enforces type-safety in client code creating requests and handling responses.
