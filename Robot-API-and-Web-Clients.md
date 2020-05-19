@@ -14,6 +14,7 @@ Links and topics for discussion.
 
 ### Data Model Definitions
 - Protocol Buffers
+- Keep serialization models (protobufs) separate from internal models
 
 ### Application Server
 - Tornado
