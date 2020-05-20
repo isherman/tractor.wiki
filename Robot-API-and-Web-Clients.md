@@ -26,6 +26,7 @@ Streaming video is handled over a side channel, using WebRTC.
   - https://github.com/googleapis/gapic-generator-typescript
   - https://github.com/googleapis/gnostic
   - https://linter.aip.dev/
+  - https://github.com/grpc-ecosystem/grpc-httpjson-transcoding
 - OpenAPI
 
 Google appears to be pushing for a standardized approach to APIs, exposed over both HTTP and gRPC, and described in Protocol Buffers. This relies on an open-source HTTP-to-gRPC transcoding proxy.
