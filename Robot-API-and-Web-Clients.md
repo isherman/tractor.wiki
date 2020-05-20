@@ -1,9 +1,22 @@
 Links and topics for discussion.
 
 
-### API Structure
-- HTTP / REST
+### API Semantics
+- Unary vs. Client-Streaming vs. Server-Streaming vs. Bidirectional
+- REST
+- Publish / Subscribe
+- Conventions
+
+As an example, the Boston Dynamics Spot API uses short-lived unary RPCs and polling. No REST.
+Streaming video is handled over a side channel, using WebRTC.
+
+### Application Layer Protocol
+- HTTP
 - Websocket
+- gRPC
+- WebRTC
+- RTPS
+- MavLink
 
 ### Service Definitions
 - Protocol Buffers
@@ -15,6 +28,7 @@ Links and topics for discussion.
 ### Data Model Definitions
 - Protocol Buffers
 - Keep serialization models (protobufs) separate from internal models
+- Important to establish conventions. See [Spot's protobuf style guide](https://github.com/boston-dynamics/spot-sdk/blob/master/protos/style_guide.md) for inspiration.
 
 ### Application Server
 - Tornado
