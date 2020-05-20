@@ -24,6 +24,15 @@ Streaming video is handled over a side channel, using WebRTC.
     - https://github.com/googleapis/gapic-showcase
   - https://github.com/twitchtv/twirp
   - https://github.com/googleapis/gapic-generator-typescript
+  - https://github.com/googleapis/gnostic
+  - https://linter.aip.dev/
+- OpenAPI
+
+Google appears to be pushing for a standardized approach to APIs, exposed over both HTTP and gRPC, and described in Protocol Buffers. This relies on an open-source HTTP-to-gRPC transcoding proxy.
+
+OpenAPI is expressive for describing HTTP/REST APIs, but code generation tools are spotty, and it doesn't provide other benefits like binary serialization.
+
+Another option is to describe services in protocol buffers but rely on a custom RPC implementation, a la Twirp.
 
 ### Data Model Definitions
 - Protocol Buffers
